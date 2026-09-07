@@ -120,6 +120,7 @@
 * [i2pd-tools](https://github.com/PurpleI2P/i2pd-tools) - Some useful tools for I2P.
 * [i2spy](https://github.com/chris-barry/i2spy) - Takes stats from many I2P nodes, and holds them in a centralized location.
 * [pyreseeder](https://github.com/PurpleI2P/pyseeder) - Reseed data managment tools for I2P.
+* [resilum-core](https://github.com/Resilum/resilum-core) - Multi-transport Reticulum node in Rust that carries mesh links over I2P through the SAM bridge, alongside Tor, Yggdrasil, QUIC and more.
 * [si-i2p-plugin](https://github.com/eyedeekay/si-i2p-plugin) - An experimental approach to provide a destination-isolating mechanism for http-over-i2p.
 * [transi2p](https://github.com/rbif/transi2p) - Transparent proxying for I2P and forwarding other addresses to Tor or clearnet.
 
