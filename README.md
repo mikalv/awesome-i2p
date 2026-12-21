@@ -125,6 +125,7 @@
 
 ### Torrents
 
+* [BoltTorrent](https://github.com/Piwqust/BoltTorrent) - BitTorrent client for Windows and macOS written in Rust, with I2P trackers and peers through a SAM v3 bridge.
 * [Transmission-I2P](https://github.com/l-n-s/transmission-i2p) - Anonymous torrent client Transmission-I2P.
 * [XD](https://github.com/majestrate/XD) - BitTorrent Client written in Go.
 * [samtracker](https://github.com/eyedeekay/samtracker) - HTTP Bittorrent tracker with automatic port-forwarding to I2P.
