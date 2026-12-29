@@ -73,6 +73,7 @@
 * [anoncoin](https://github.com/Anoncoin/anoncoin) - Anoncoin (ANC) is a peer-to-peer digital cryptocurrency that focuses on privacy and anonymity for its users. Created in June 2013, it is the first and only currency to have built-in support for both the I2P darknet and Tor network that conceal the IP address of the user.
 * [bitcoin](https://github.com/bitcoin/bitcoin) - Bitcoin Core. More info [here](https://github.com/bitcoin/bitcoin/blob/master/doc/i2p.md).
 * [GOSTCoin](https://github.com/GOSTSec/gostcoin) - GOSTCoin (GST) is a digital currency based on blockchain technology. It allows instant payments worldwide with focus on privacy and security of its users.
+* [Latens](https://github.com/latensnetwork/latens) - Private-payments network with shielded transactions. The macOS and Linux wallets bundle i2pd and connect over I2P first, then Tor. Mainnet Beta, not audited.
 * [monero](https://github.com/monero-project/monero) - Monero: the secure, private, untraceable cryptocurrency. It is open-source and accessible to all. With Monero, you are your own bank. Only you control and are responsible for your funds. Your accounts and transactions are kept private from prying eyes.
 
 ### Docker
