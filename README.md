@@ -105,6 +105,7 @@
 
 ### Messaging
 
+* [BloodChat](https://bloodchat.github.io/) - Post-quantum E2EE P2P communications framework using I2P via local SAMv3.3 as its blind relay layer.
 * [MaladaN-Messenger-Client](https://github.com/MaladaN/MaladaN-Messenger-Client) - An end to end encrypted Messenger that uses the signal protocol over the I2P network.
 * [MaladaN-Messenger-Server](https://github.com/MaladaN/MaladaN-Messenger-Server) - MaladaN Messenger Server end, for messaging using the signal protocol through I2P.
 * [i2pchat](https://github.com/hypnosis-i2p/i2pchat) - I2PChat. Previously I2P Qt Messenger.
